@@ -1,0 +1,717 @@
+[
+  {
+    "id": 1,
+    "text": "I see myself as someone who is talkative.",
+    "category": "Extraversion"
+  },
+  {
+    "id": 2,
+    "text": "I see myself as someone who tends to find fault with others.",
+    "category": "Agreeableness (R)"
+  },
+  {
+    "id": 3,
+    "text": "I see myself as someone who does a thorough job.",
+    "category": "Conscientiousness"
+  },
+  {
+    "id": 4,
+    "text": "I see myself as someone who is depressed, blue.",
+    "category": "Neuroticism"
+  },
+  {
+    "id": 5,
+    "text": "I see myself as someone who is original, comes up with new ideas.",
+    "category": "Openness"
+  },
+  {
+    "id": 6,
+    "text": "I see myself as someone who is reserved.",
+    "category": "Extraversion (R)"
+  },
+  {
+    "id": 7,
+    "text": "I see myself as someone who is helpful and unselfish with others.",
+    "category": "Agreeableness"
+  },
+  {
+    "id": 8,
+    "text": "I see myself as someone who can be somewhat careless.",
+    "category": "Conscientiousness (R)"
+  },
+  {
+    "id": 9,
+    "text": "I see myself as someone who is relaxed, handles stress well.",
+    "category": "Neuroticism (R)"
+  },
+  {
+    "id": 10,
+    "text": "I see myself as someone who is curious about many different things.",
+    "category": "Openness"
+  },
+  {
+    "id": 11,
+    "text": "I see myself as someone who is full of energy.",
+    "category": "Extraversion"
+  },
+  {
+    "id": 12,
+    "text": "I see myself as someone who starts quarrels with others.",
+    "category": "Agreeableness (R)"
+  },
+  {
+    "id": 13,
+    "text": "I see myself as someone who is a reliable worker.",
+    "category": "Conscientiousness"
+  },
+  {
+    "id": 14,
+    "text": "I see myself as someone who can be tense.",
+    "category": "Neuroticism"
+  },
+  {
+    "id": 15,
+    "text": "I see myself as someone who is ingenious, a deep thinker.",
+    "category": "Openness"
+  },
+  {
+    "id": 16,
+    "text": "I see myself as someone who generates a lot of enthusiasm.",
+    "category": "Extraversion"
+  },
+  {
+    "id": 17,
+    "text": "I see myself as someone who has a forgiving nature.",
+    "category": "Agreeableness"
+  },
+  {
+    "id": 18,
+    "text": "I see myself as someone who tends to be disorganized.",
+    "category": "Conscientiousness (R)"
+  },
+  {
+    "id": 19,
+    "text": "I see myself as someone who worries a lot.",
+    "category": "Neuroticism"
+  },
+  {
+    "id": 20,
+    "text": "I see myself as someone who has an active imagination.",
+    "category": "Openness"
+  },
+  {
+    "id": 21,
+    "text": "I see myself as someone who tends to be quiet.",
+    "category": "Extraversion (R)"
+  },
+  {
+    "id": 22,
+    "text": "I see myself as someone who is generally trusting.",
+    "category": "Agreeableness"
+  },
+  {
+    "id": 23,
+    "text": "I see myself as someone who tends to be lazy.",
+    "category": "Conscientiousness (R)"
+  },
+  {
+    "id": 24,
+    "text": "I see myself as someone who is emotionally stable, not easily upset.",
+    "category": "Neuroticism (R)"
+  },
+  {
+    "id": 25,
+    "text": "I see myself as someone who is inventive.",
+    "category": "Openness"
+  },
+  {
+    "id": 26,
+    "text": "I see myself as someone who has an assertive personality.",
+    "category": "Extraversion"
+  },
+  {
+    "id": 27,
+    "text": "I see myself as someone who can be cold and aloof.",
+    "category": "Agreeableness (R)"
+  },
+  {
+    "id": 28,
+    "text": "I see myself as someone who perseveres until the task is finished.",
+    "category": "Conscientiousness"
+  },
+  {
+    "id": 29,
+    "text": "I see myself as someone who can be moody.",
+    "category": "Neuroticism"
+  },
+  {
+    "id": 30,
+    "text": "I see myself as someone who values artistic, aesthetic experiences.",
+    "category": "Openness"
+  },
+  {
+    "id": 31,
+    "text": "I see myself as someone who is sometimes shy, inhibited.",
+    "category": "Extraversion (R)"
+  },
+  {
+    "id": 32,
+    "text": "I see myself as someone who is considerate and kind to almost everyone.",
+    "category": "Agreeableness"
+  },
+  {
+    "id": 33,
+    "text": "I see myself as someone who does things efficiently.",
+    "category": "Conscientiousness"
+  },
+  {
+    "id": 34,
+    "text": "I see myself as someone who remains calm in tense situations.",
+    "category": "Neuroticism (R)"
+  },
+  {
+    "id": 35,
+    "text": "I see myself as someone who prefers work that is routine.",
+    "category": "Openness (R)"
+  },
+  {
+    "id": 36,
+    "text": "I see myself as someone who is outgoing, sociable.",
+    "category": "Extraversion"
+  },
+  {
+    "id": 37,
+    "text": "I see myself as someone who is sometimes rude to others.",
+    "category": "Agreeableness (R)"
+  },
+  {
+    "id": 38,
+    "text": "I see myself as someone who makes plans and follows through with them.",
+    "category": "Conscientiousness"
+  },
+  {
+    "id": 39,
+    "text": "I see myself as someone who gets nervous easily.",
+    "category": "Neuroticism"
+  },
+  {
+    "id": 40,
+    "text": "I see myself as someone who likes to reflect, play with ideas.",
+    "category": "Openness"
+  },
+  {
+    "id": 41,
+    "text": "I see myself as someone who has few artistic interests.",
+    "category": "Openness (R)"
+  },
+  {
+    "id": 42,
+    "text": "I see myself as someone who likes to cooperate with others.",
+    "category": "Agreeableness"
+  },
+  {
+    "id": 43,
+    "text": "I see myself as someone who is easily distracted.",
+    "category": "Conscientiousness (R)"
+  },
+  {
+    "id": 44,
+    "text": "I see myself as someone who is sophisticated in art, music, or literature.",
+    "category": "Openness"
+  },
+  {
+    "id": 45,
+    "text": "I wouldn’t cheat on a test even if I knew I wouldn’t get caught.",
+    "category": "Honesty-Humility"
+  },
+  {
+    "id": 46,
+    "text": "I feel reasonably satisfied with myself overall.",
+    "category": "Emotionality"
+  },
+  {
+    "id": 47,
+    "text": "I feel comfortable around people I don’t know well.",
+    "category": "Extraversion"
+  },
+  {
+    "id": 48,
+    "text": "I rarely hold a grudge, even against people who have badly wronged me.",
+    "category": "Agreeableness"
+  },
+  {
+    "id": 49,
+    "text": "I plan ahead and organize things to avoid scrambling at the last minute.",
+    "category": "Conscientiousness"
+  },
+  {
+    "id": 50,
+    "text": "I would enjoy exploring strange places.",
+    "category": "Openness"
+  },
+  {
+    "id": 51,
+    "text": "I wouldn’t use flattery to get a raise or promotion at work.",
+    "category": "Honesty-Humility"
+  },
+  {
+    "id": 52,
+    "text": "I worry a lot less than most people do.",
+    "category": "Emotionality (R)"
+  },
+  {
+    "id": 53,
+    "text": "I often express my enthusiasm by being lively and talkative.",
+    "category": "Extraversion"
+  },
+  {
+    "id": 54,
+    "text": "I tend to forgive others easily.",
+    "category": "Agreeableness"
+  },
+  {
+    "id": 55,
+    "text": "I pay attention to details and avoid making mistakes.",
+    "category": "Conscientiousness"
+  },
+  {
+    "id": 56,
+    "text": "I enjoy examining philosophical ideas.",
+    "category": "Openness"
+  },
+  {
+    "id": 57,
+    "text": "I wouldn’t steal even if I were desperate.",
+    "category": "Honesty-Humility"
+  },
+  {
+    "id": 58,
+    "text": "I sometimes feel anxious without knowing why.",
+    "category": "Emotionality"
+  },
+  {
+    "id": 59,
+    "text": "I like to get involved in social events where I can meet new people.",
+    "category": "Extraversion"
+  },
+  {
+    "id": 60,
+    "text": "I avoid starting arguments with others.",
+    "category": "Agreeableness"
+  },
+  {
+    "id": 61,
+    "text": "I try to complete tasks as soon as possible instead of delaying them.",
+    "category": "Conscientiousness"
+  },
+  {
+    "id": 62,
+    "text": "I enjoy learning about art, culture, or history.",
+    "category": "Openness"
+  },
+  {
+    "id": 63,
+    "text": "I wouldn’t lie to get what I want.",
+    "category": "Honesty-Humility"
+  },
+  {
+    "id": 64,
+    "text": "I sometimes need a lot of emotional support from others.",
+    "category": "Emotionality"
+  },
+  {
+    "id": 65,
+    "text": "I enjoy being the center of attention at gatherings.",
+    "category": "Extraversion"
+  },
+  {
+    "id": 66,
+    "text": "I generally accept others’ opinions even when they differ from mine.",
+    "category": "Agreeableness"
+  },
+  {
+    "id": 67,
+    "text": "I work hard to achieve my goals.",
+    "category": "Conscientiousness"
+  },
+  {
+    "id": 68,
+    "text": "I am curious about how things work.",
+    "category": "Openness"
+  },
+  {
+    "id": 69,
+    "text": "I wouldn’t take advantage of someone even if it were easy.",
+    "category": "Honesty-Humility"
+  },
+  {
+    "id": 70,
+    "text": "I sometimes get frightened in the dark.",
+    "category": "Emotionality"
+  },
+  {
+    "id": 71,
+    "text": "I feel energized by interacting with groups of people.",
+    "category": "Extraversion"
+  },
+  {
+    "id": 72,
+    "text": "I avoid insulting people even when they deserve it.",
+    "category": "Agreeableness"
+  },
+  {
+    "id": 73,
+    "text": "I usually stick to my commitments once I make them.",
+    "category": "Conscientiousness"
+  },
+  {
+    "id": 74,
+    "text": "I have a vivid imagination.",
+    "category": "Openness"
+  },
+  {
+    "id": 75,
+    "text": "I wouldn’t exaggerate my achievements to impress others.",
+    "category": "Honesty-Humility"
+  },
+  {
+    "id": 76,
+    "text": "I feel nervous when something bad might happen.",
+    "category": "Emotionality"
+  },
+  {
+    "id": 77,
+    "text": "I am usually talkative and sociable.",
+    "category": "Extraversion"
+  },
+  {
+    "id": 78,
+    "text": "I am patient with people who make mistakes.",
+    "category": "Agreeableness"
+  },
+  {
+    "id": 79,
+    "text": "I like to keep things neat and tidy.",
+    "category": "Conscientiousness"
+  },
+  {
+    "id": 80,
+    "text": "I enjoy trying foods from different cultures.",
+    "category": "Openness"
+  },
+  {
+    "id": 81,
+    "text": "I wouldn’t break a promise to a friend.",
+    "category": "Honesty-Humility"
+  },
+  {
+    "id": 82,
+    "text": "I often worry about little things.",
+    "category": "Emotionality"
+  },
+  {
+    "id": 83,
+    "text": "I feel confident when speaking in front of a crowd.",
+    "category": "Extraversion"
+  },
+  {
+    "id": 84,
+    "text": "I avoid being mean or cruel to others.",
+    "category": "Agreeableness"
+  },
+  {
+    "id": 85,
+    "text": "I usually finish what I start.",
+    "category": "Conscientiousness"
+  },
+  {
+    "id": 86,
+    "text": "I enjoy reading challenging literature.",
+    "category": "Openness"
+  },
+  {
+    "id": 87,
+    "text": "I wouldn’t use unfair methods to get ahead.",
+    "category": "Honesty-Humility"
+  },
+  {
+    "id": 88,
+    "text": "I sometimes feel helpless in difficult situations.",
+    "category": "Emotionality"
+  },
+  {
+    "id": 89,
+    "text": "I like to be around people most of the time.",
+    "category": "Extraversion"
+  },
+  {
+    "id": 90,
+    "text": "I rarely get angry, even when provoked.",
+    "category": "Agreeableness"
+  },
+  {
+    "id": 91,
+    "text": "I make sure my work is well-organized.",
+    "category": "Conscientiousness"
+  },
+  {
+    "id": 92,
+    "text": "I enjoy creative writing or storytelling.",
+    "category": "Openness"
+  },
+  {
+    "id": 93,
+    "text": "I wouldn’t take things that don’t belong to me.",
+    "category": "Honesty-Humility"
+  },
+  {
+    "id": 94,
+    "text": "I often feel sentimental when I think about past events.",
+    "category": "Emotionality"
+  },
+  {
+    "id": 95,
+    "text": "I am comfortable leading group discussions.",
+    "category": "Extraversion"
+  },
+  {
+    "id": 96,
+    "text": "I try to avoid conflicts as much as possible.",
+    "category": "Agreeableness"
+  },
+  {
+    "id": 97,
+    "text": "I make a list of things to do and check them off as I go.",
+    "category": "Conscientiousness"
+  },
+  {
+    "id": 98,
+    "text": "I like to look at things from many different perspectives.",
+    "category": "Openness"
+  },
+  {
+    "id": 99,
+    "text": "I wouldn’t pretend to like someone just to get something from them.",
+    "category": "Honesty-Humility"
+  },
+  {
+    "id": 100,
+    "text": "I sometimes cry during sad movies.",
+    "category": "Emotionality"
+  },
+  {
+    "id": 101,
+    "text": "I talk easily to people I meet for the first time.",
+    "category": "Extraversion"
+  },
+  {
+    "id": 102,
+    "text": "I usually go out of my way to help others.",
+    "category": "Agreeableness"
+  },
+  {
+    "id": 103,
+    "text": "I try to do my work systematically.",
+    "category": "Conscientiousness"
+  },
+  {
+    "id": 104,
+    "text": "I enjoy playing with abstract ideas.",
+    "category": "Openness"
+  },
+  {
+    "id": 105,
+    "text": "I wouldn’t manipulate someone to get my way.",
+    "category": "Honesty-Humility"
+  },
+  {
+    "id": 106,
+    "text": "I often feel nervous in unfamiliar situations.",
+    "category": "Emotionality"
+  },
+  {
+    "id": 107,
+    "text": "I often feel excited and enthusiastic.",
+    "category": "Extraversion"
+  },
+  {
+    "id": 108,
+    "text": "I am usually polite and respectful toward others.",
+    "category": "Agreeableness"
+  },
+  {
+    "id": 109,
+    "text": "I pay close attention when instructions are given.",
+    "category": "Conscientiousness"
+  },
+  {
+    "id": 110,
+    "text": "I enjoy watching documentaries.",
+    "category": "Openness"
+  },
+  {
+    "id": 111,
+    "text": "I wouldn’t betray a friend’s trust.",
+    "category": "Honesty-Humility"
+  },
+  {
+    "id": 112,
+    "text": "I sometimes feel easily stressed by daily tasks.",
+    "category": "Emotionality"
+  },
+  {
+    "id": 113,
+    "text": "I usually enjoy being active and busy with people.",
+    "category": "Extraversion"
+  },
+  {
+    "id": 114,
+    "text": "I usually control my temper well.",
+    "category": "Agreeableness"
+  },
+  {
+    "id": 115,
+    "text": "I put effort into doing things carefully.",
+    "category": "Conscientiousness"
+  },
+  {
+    "id": 116,
+    "text": "I enjoy attending cultural events.",
+    "category": "Openness"
+  },
+  {
+    "id": 117,
+    "text": "I wouldn’t cheat in a game to win.",
+    "category": "Honesty-Humility"
+  },
+  {
+    "id": 118,
+    "text": "I often get anxious about the future.",
+    "category": "Emotionality"
+  },
+  {
+    "id": 119,
+    "text": "I feel comfortable introducing myself to strangers.",
+    "category": "Extraversion"
+  },
+  {
+    "id": 120,
+    "text": "I usually try to see things from others’ perspectives.",
+    "category": "Agreeableness"
+  },
+  {
+    "id": 121,
+    "text": "I stick to schedules and deadlines.",
+    "category": "Conscientiousness"
+  },
+  {
+    "id": 122,
+    "text": "I enjoy exploring new artistic styles.",
+    "category": "Openness"
+  },
+  {
+    "id": 123,
+    "text": "I wouldn’t take more than my fair share.",
+    "category": "Honesty-Humility"
+  },
+  {
+    "id": 124,
+    "text": "I sometimes feel like I need protection from others.",
+    "category": "Emotionality"
+  },
+  {
+    "id": 125,
+    "text": "I am usually cheerful and optimistic.",
+    "category": "Extraversion"
+  },
+  {
+    "id": 126,
+    "text": "I usually go along with what others want.",
+    "category": "Agreeableness"
+  },
+  {
+    "id": 127,
+    "text": "I keep my belongings in order.",
+    "category": "Conscientiousness"
+  },
+  {
+    "id": 128,
+    "text": "I enjoy analyzing complex problems.",
+    "category": "Openness"
+  },
+  {
+    "id": 129,
+    "text": "I wouldn’t mislead people for personal gain.",
+    "category": "Honesty-Humility"
+  },
+  {
+    "id": 130,
+    "text": "I often worry about making mistakes.",
+    "category": "Emotionality"
+  },
+  {
+    "id": 131,
+    "text": "I am enthusiastic when talking with others.",
+    "category": "Extraversion"
+  },
+  {
+    "id": 132,
+    "text": "I usually avoid making people feel bad.",
+    "category": "Agreeableness"
+  },
+  {
+    "id": 133,
+    "text": "I try to do things according to a plan.",
+    "category": "Conscientiousness"
+  },
+  {
+    "id": 134,
+    "text": "I enjoy learning about scientific discoveries.",
+    "category": "Openness"
+  },
+  {
+    "id": 135,
+    "text": "I wouldn’t take bribes even if offered.",
+    "category": "Honesty-Humility"
+  },
+  {
+    "id": 136,
+    "text": "I sometimes feel nervous in social situations.",
+    "category": "Emotionality"
+  },
+  {
+    "id": 137,
+    "text": "I enjoy being in lively conversations.",
+    "category": "Extraversion"
+  },
+  {
+    "id": 138,
+    "text": "I usually show sympathy to people in need.",
+    "category": "Agreeableness"
+  },
+  {
+    "id": 139,
+    "text": "I finish my tasks on time.",
+    "category": "Conscientiousness"
+  },
+  {
+    "id": 140,
+    "text": "I enjoy experimenting with new hobbies.",
+    "category": "Openness"
+  },
+  {
+    "id": 141,
+    "text": "I wouldn’t deliberately mislead someone.",
+    "category": "Honesty-Humility"
+  },
+  {
+    "id": 142,
+    "text": "I sometimes get easily worried about health problems.",
+    "category": "Emotionality"
+  },
+  {
+    "id": 143,
+    "text": "I am outgoing and talkative in social gatherings.",
+    "category": "Extraversion"
+  }
+]
