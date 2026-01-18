@@ -1,0 +1,10 @@
+CREATE DATABASE sem_project;
+
+USE sem_project;
+
+CREATE TABLE results (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    username VARCHAR(100) NOT NULL,
+    score INT NOT NULL,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);

@@ -1,0 +1,144 @@
+item_id,text,a_priori_factor
+1,I see myself as someone who is talkative.,Extraversion
+2,I see myself as someone who tends to find fault with others.,Agreeableness (R)
+3,I see myself as someone who does a thorough job.,Conscientiousness
+4,"I see myself as someone who is depressed, blue.",Neuroticism
+5,"I see myself as someone who is original, comes up with new ideas.",Openness
+6,I see myself as someone who is reserved.,Extraversion (R)
+7,I see myself as someone who is helpful and unselfish with others.,Agreeableness
+8,I see myself as someone who can be somewhat careless.,Conscientiousness (R)
+9,"I see myself as someone who is relaxed, handles stress well.",Neuroticism (R)
+10,I see myself as someone who is curious about many different things.,Openness
+11,I see myself as someone who is full of energy.,Extraversion
+12,I see myself as someone who starts quarrels with others.,Agreeableness (R)
+13,I see myself as someone who is a reliable worker.,Conscientiousness
+14,I see myself as someone who can be tense.,Neuroticism
+15,"I see myself as someone who is ingenious, a deep thinker.",Openness
+16,I see myself as someone who generates a lot of enthusiasm.,Extraversion
+17,I see myself as someone who has a forgiving nature.,Agreeableness
+18,I see myself as someone who tends to be disorganized.,Conscientiousness (R)
+19,I see myself as someone who worries a lot.,Neuroticism
+20,I see myself as someone who has an active imagination.,Openness
+21,I see myself as someone who tends to be quiet.,Extraversion (R)
+22,I see myself as someone who is generally trusting.,Agreeableness
+23,I see myself as someone who tends to be lazy.,Conscientiousness (R)
+24,"I see myself as someone who is emotionally stable, not easily upset.",Neuroticism (R)
+25,I see myself as someone who is inventive.,Openness
+26,I see myself as someone who has an assertive personality.,Extraversion
+27,I see myself as someone who can be cold and aloof.,Agreeableness (R)
+28,I see myself as someone who perseveres until the task is finished.,Conscientiousness
+29,I see myself as someone who can be moody.,Neuroticism
+30,"I see myself as someone who values artistic, aesthetic experiences.",Openness
+31,"I see myself as someone who is sometimes shy, inhibited.",Extraversion (R)
+32,I see myself as someone who is considerate and kind to almost everyone.,Agreeableness
+33,I see myself as someone who does things efficiently.,Conscientiousness
+34,I see myself as someone who remains calm in tense situations.,Neuroticism (R)
+35,I see myself as someone who prefers work that is routine.,Openness (R)
+36,"I see myself as someone who is outgoing, sociable.",Extraversion
+37,I see myself as someone who is sometimes rude to others.,Agreeableness (R)
+38,I see myself as someone who makes plans and follows through with them.,Conscientiousness
+39,I see myself as someone who gets nervous easily.,Neuroticism
+40,"I see myself as someone who likes to reflect, play with ideas.",Openness
+41,I see myself as someone who has few artistic interests.,Openness (R)
+42,I see myself as someone who likes to cooperate with others.,Agreeableness
+43,I see myself as someone who is easily distracted.,Conscientiousness (R)
+44,"I see myself as someone who is sophisticated in art, music, or literature.",Openness
+45,I wouldn’t cheat on a test even if I knew I wouldn’t get caught.,Honesty-Humility
+46,I feel reasonably satisfied with myself overall.,Emotionality
+47,I feel comfortable around people I don’t know well.,Extraversion
+48,"I rarely hold a grudge, even against people who have badly wronged me.",Agreeableness
+49,I plan ahead and organize things to avoid scrambling at the last minute.,Conscientiousness
+50,I would enjoy exploring strange places.,Openness
+51,I wouldn’t use flattery to get a raise or promotion at work.,Honesty-Humility
+52,I worry a lot less than most people do.,Emotionality (R)
+53,I often express my enthusiasm by being lively and talkative.,Extraversion
+54,I tend to forgive others easily.,Agreeableness
+55,I pay attention to details and avoid making mistakes.,Conscientiousness
+56,I enjoy examining philosophical ideas.,Openness
+57,I wouldn’t steal even if I were desperate.,Honesty-Humility
+58,I sometimes feel anxious without knowing why.,Emotionality
+59,I like to get involved in social events where I can meet new people.,Extraversion
+60,I avoid starting arguments with others.,Agreeableness
+61,I try to complete tasks as soon as possible instead of delaying them.,Conscientiousness
+62,"I enjoy learning about art, culture, or history.",Openness
+63,I wouldn’t lie to get what I want.,Honesty-Humility
+64,I sometimes need a lot of emotional support from others.,Emotionality
+65,I enjoy being the center of attention at gatherings.,Extraversion
+66,I generally accept others’ opinions even when they differ from mine.,Agreeableness
+67,I work hard to achieve my goals.,Conscientiousness
+68,I am curious about how things work.,Openness
+69,I wouldn’t take advantage of someone even if it were easy.,Honesty-Humility
+70,I sometimes get frightened in the dark.,Emotionality
+71,I feel energized by interacting with groups of people.,Extraversion
+72,I avoid insulting people even when they deserve it.,Agreeableness
+73,I usually stick to my commitments once I make them.,Conscientiousness
+74,I have a vivid imagination.,Openness
+75,I wouldn’t exaggerate my achievements to impress others.,Honesty-Humility
+76,I feel nervous when something bad might happen.,Emotionality
+77,I am usually talkative and sociable.,Extraversion
+78,I am patient with people who make mistakes.,Agreeableness
+79,I like to keep things neat and tidy.,Conscientiousness
+80,I enjoy trying foods from different cultures.,Openness
+81,I wouldn’t break a promise to a friend.,Honesty-Humility
+82,I often worry about little things.,Emotionality
+83,I feel confident when speaking in front of a crowd.,Extraversion
+84,I avoid being mean or cruel to others.,Agreeableness
+85,I usually finish what I start.,Conscientiousness
+86,I enjoy reading challenging literature.,Openness
+87,I wouldn’t use unfair methods to get ahead.,Honesty-Humility
+88,I sometimes feel helpless in difficult situations.,Emotionality
+89,I like to be around people most of the time.,Extraversion
+90,"I rarely get angry, even when provoked.",Agreeableness
+91,I make sure my work is well-organized.,Conscientiousness
+92,I enjoy creative writing or storytelling.,Openness
+93,I wouldn’t take things that don’t belong to me.,Honesty-Humility
+94,I often feel sentimental when I think about past events.,Emotionality
+95,I am comfortable leading group discussions.,Extraversion
+96,I try to avoid conflicts as much as possible.,Agreeableness
+97,I make a list of things to do and check them off as I go.,Conscientiousness
+98,I like to look at things from many different perspectives.,Openness
+99,I wouldn’t pretend to like someone just to get something from them.,Honesty-Humility
+100,I sometimes cry during sad movies.,Emotionality
+101,I talk easily to people I meet for the first time.,Extraversion
+102,I usually go out of my way to help others.,Agreeableness
+103,I try to do my work systematically.,Conscientiousness
+104,I enjoy playing with abstract ideas.,Openness
+105,I wouldn’t manipulate someone to get my way.,Honesty-Humility
+106,I often feel nervous in unfamiliar situations.,Emotionality
+107,I often feel excited and enthusiastic.,Extraversion
+108,I am usually polite and respectful toward others.,Agreeableness
+109,I pay close attention when instructions are given.,Conscientiousness
+110,I enjoy watching documentaries.,Openness
+111,I wouldn’t betray a friend’s trust.,Honesty-Humility
+112,I sometimes feel easily stressed by daily tasks.,Emotionality
+113,I usually enjoy being active and busy with people.,Extraversion
+114,I usually control my temper well.,Agreeableness
+115,I put effort into doing things carefully.,Conscientiousness
+116,I enjoy attending cultural events.,Openness
+117,I wouldn’t cheat in a game to win.,Honesty-Humility
+118,I often get anxious about the future.,Emotionality
+119,I feel comfortable introducing myself to strangers.,Extraversion
+120,I usually try to see things from others’ perspectives.,Agreeableness
+121,I stick to schedules and deadlines.,Conscientiousness
+122,I enjoy exploring new artistic styles.,Openness
+123,I wouldn’t take more than my fair share.,Honesty-Humility
+124,I sometimes feel like I need protection from others.,Emotionality
+125,I am usually cheerful and optimistic.,Extraversion
+126,I usually go along with what others want.,Agreeableness
+127,I keep my belongings in order.,Conscientiousness
+128,I enjoy analyzing complex problems.,Openness
+129,I wouldn’t mislead people for personal gain.,Honesty-Humility
+130,I often worry about making mistakes.,Emotionality
+131,I am enthusiastic when talking with others.,Extraversion
+132,I usually avoid making people feel bad.,Agreeableness
+133,I try to do things according to a plan.,Conscientiousness
+134,I enjoy learning about scientific discoveries.,Openness
+135,I wouldn’t take bribes even if offered.,Honesty-Humility
+136,I sometimes feel nervous in social situations.,Emotionality
+137,I enjoy being in lively conversations.,Extraversion
+138,I usually show sympathy to people in need.,Agreeableness
+139,I finish my tasks on time.,Conscientiousness
+140,I enjoy experimenting with new hobbies.,Openness
+141,I wouldn’t deliberately mislead someone.,Honesty-Humility
+142,I sometimes get easily worried about health problems.,Emotionality
+143,I am outgoing and talkative in social gatherings.,Extraversion
