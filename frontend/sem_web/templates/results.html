@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Quiz Result</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f5f7fa;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+    .result-card {
+      background: #fff;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      width: 450px;
+      text-align: center;
+    }
+    h1 {
+      color: #2c3e50;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 20px;
+    }
+    table, th, td {
+      border: 1px solid #ddd;
+    }
+    th, td {
+      padding: 10px;
+      text-align: left;
+    }
+    th {
+      background: #f1f1f1;
+    }
+    .btn {
+      margin-top: 20px;
+      padding: 10px 20px;
+      border: none;
+      background: #3498db;
+      color: white;
+      font-size: 16px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    .btn:hover {
+      background: #2980b9;
+    }
+  </style>
+</head>
+<body>
+  <div class="result-card">
+    <h1>Quiz Result</h1>
+    {% if result %}
+    <table>
+      <tr>
+        <th>Name</th>
+        <td>{{ result.username }}</td>
+      </tr>
+      <tr>
+        <th>Email</th>
+        <td>{{ result.email }}</td>
+      </tr>
+      <tr>
+        <th>Age</th>
+        <td>{{ result.age }}</td>
+      </tr>
+      <tr>
+        <th>Score</th>
+        <td>{{ result.score }}</td>
+      </tr>
+      <tr>
+        <th>Score</th>
+        <td>{{ result.personality_type }}</td>
+      </tr>
+      <tr>
+        <th>Personality</th>
+        <td>{{ result.personality }}</td>
+      </tr>
+    </table>
+    {% else %}
+      <p>No result available.</p>
+    {% endif %}
+
+    <form action="{{ url_for('quiz') }}">
+      <button class="btn">Take Quiz Again</button>
+    </form>
+  </div>
+</body>
+</html>

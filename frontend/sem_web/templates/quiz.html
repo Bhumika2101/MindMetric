@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% block content %}
+<form method="POST" action="{{ url_for('quiz') }}">
+  <label>Name:</label>
+  <input type="text" name="username" required><br><br>
+
+  <label>Email:</label>
+  <input type="email" name="email" required><br><br>
+
+  <label>Age:</label>
+  <input type="number" name="age" required><br><br>
+
+  <h3>Answer the questions:</h3>
+  {% for q in questions %}
+    <p>{{ loop.index }}. {{ q.text }}</p>
+    <input type="radio" name="q_{{ q.id }}" value="3" required> Yes
+    <input type="radio" name="q_{{ q.id }}" value="1"> Sometimes
+    <input type="radio" name="q_{{ q.id }}" value="0"> No
+    <br><br>
+  {% endfor %}
+
+  <button type="submit">Submit Quiz</button>
+</form>
+{% endblock %}

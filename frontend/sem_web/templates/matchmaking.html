@@ -1,0 +1,36 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h2>Personality Matchmaking</h2>
+
+<form method="POST">
+    <label>Select your personality:</label>
+    <select name="personality" required>
+        <option value="">-- Select --</option>
+        <option value="Extrovert">Extrovert</option>
+        <option value="Introvert">Introvert</option>
+        <option value="Ambivert">Ambivert</option>
+        <option value="Thinker">Thinker</option>
+        <option value="Feeler">Feeler</option>
+    </select>
+    <br><br>
+    <button type="submit">Find Matches</button>
+</form>
+
+{% if personality %}
+    <h3>Matches for {{ personality }}</h3>
+
+    {% if matches %}
+        <ul>
+            {% for user in matches %}
+                <li>
+                    <strong>{{ user.username }}</strong> — {{ user.email }}
+                </li>
+            {% endfor %}
+        </ul>
+    {% else %}
+        <p>No matches found.</p>
+    {% endif %}
+{% endif %}
+
+{% endblock %}
